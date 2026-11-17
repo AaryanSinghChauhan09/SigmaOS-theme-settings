@@ -3,7 +3,7 @@ name = "SigmaOS-mint-theme-settings"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "mint-theme-settings component"
+description = "Mint theme settings port for SigmaOS"
 upstream = []
 
 [contract]
