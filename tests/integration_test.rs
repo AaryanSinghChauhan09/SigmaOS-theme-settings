@@ -1,8 +1,8 @@
-// Integration test for SigmaOS-mint-theme-settings
+// Integration test for SigmaOS-theme-settings
 // Verifies the crate builds and links as a dependency.
 #![allow(unused_imports)]
 
-use mint_theme_settings as _;
+use sigmaos_theme_settings as _;
 
 #[test]
 fn crate_links_and_runs() {

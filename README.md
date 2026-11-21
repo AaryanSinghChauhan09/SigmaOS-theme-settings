@@ -1,4 +1,4 @@
-# SigmaOS-mint-theme-settings
+# SigmaOS-theme-settings
 
 Mint theme settings port for SigmaOS
 

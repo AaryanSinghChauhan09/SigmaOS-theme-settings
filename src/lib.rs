@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-mint-theme-settings: mint theme settings component model.
+//! SigmaOS-theme-settings: mint theme settings component model.
 //!
 //! Real implementation: settings, events, validation, deterministic storage.
 //! Replaces the placeholder stub.

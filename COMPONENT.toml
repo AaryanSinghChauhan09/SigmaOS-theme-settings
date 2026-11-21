@@ -1,5 +1,5 @@
 [component]
-name = "SigmaOS-mint-theme-settings"
+name = "SigmaOS-theme-settings"
 tier = 2
 stability = "beta"
 language = "rust"
