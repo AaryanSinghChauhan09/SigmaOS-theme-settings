@@ -1,5 +1,9 @@
 //! theme-settings — backend-dispatch library.
+//!
+//! Plus a Mint/GTK theme model: index.theme parser, color schemes
+//! with WCAG contrast, gtk.css rules, theme inheritance chains.
 #![forbid(unsafe_code)]
+pub mod theme;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
