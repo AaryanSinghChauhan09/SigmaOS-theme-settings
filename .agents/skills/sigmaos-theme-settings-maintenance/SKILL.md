@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-settings-maintenance
-description: Maintain SigmaOS-theme-settings (system): Mint theme settings port for SigmaOS
+description: "Maintain SigmaOS-theme-settings (system): Mint theme settings port for SigmaOS"
 ---
 
 # SigmaOS-theme-settings Maintenance & Parity Skill
