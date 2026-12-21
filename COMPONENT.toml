@@ -7,7 +7,7 @@ description = "Mint theme settings port for SigmaOS"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-theme-settings"]
 depends_on = []
 
 [maturity]
