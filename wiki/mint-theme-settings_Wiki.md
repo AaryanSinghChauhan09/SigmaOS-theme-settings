@@ -4,7 +4,7 @@ Mint theme settings port for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-theme-settings`
 - **Maturity:** Implemented
 - **Language:** rust
 
